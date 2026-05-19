@@ -1,0 +1,25 @@
+package mk.finki.ukim.emt.lab1.model;
+
+import jakarta.persistence.*;
+import lombok.Data;
+import mk.finki.ukim.emt.lab1.model.enums.Role;
+
+@Entity
+@Data
+@Table(name = "app_users")
+public class User {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+
+    private String name;
+
+    @Column(unique = true, nullable = false)
+    private String username;
+
+    private String password;
+
+    @Enumerated(EnumType.STRING)
+    private Role role;
+}

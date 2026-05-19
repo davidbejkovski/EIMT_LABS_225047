@@ -1,11 +1,15 @@
 package mk.finki.ukim.emt.lab1.model;
 
 import jakarta.persistence.*;
+import lombok.Data;
+import lombok.Getter;
 import mk.finki.ukim.emt.lab1.model.enums.Category;
 import mk.finki.ukim.emt.lab1.model.enums.Condition;
 import java.time.LocalDateTime;
 
+@Getter
 @Entity
+@Data
 public class Accommodation {
 
     @Id
@@ -32,42 +36,6 @@ public class Accommodation {
     private boolean rented;
 
     public Accommodation() {}
-
-    public Long getId() {
-        return id;
-    }
-
-    public LocalDateTime getCreatedAt() {
-        return createdAt;
-    }
-
-    public LocalDateTime getUpdatedAt() {
-        return updatedAt;
-    }
-
-    public String getName() {
-        return name;
-    }
-
-    public Category getCategory() {
-        return category;
-    }
-
-    public Condition getCondition() {
-        return condition;
-    }
-
-    public Host getHost() {
-        return host;
-    }
-
-    public Integer getNumRooms() {
-        return numRooms;
-    }
-
-    public boolean isRented() {
-        return rented;
-    }
 
     public void setId(Long id) {
         this.id = id;

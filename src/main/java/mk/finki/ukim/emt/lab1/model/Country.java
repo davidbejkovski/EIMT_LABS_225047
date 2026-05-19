@@ -1,10 +1,13 @@
 package mk.finki.ukim.emt.lab1.model;
 
 import jakarta.persistence.*;
+import lombok.Data;
+import lombok.Getter;
 
 
-
+@Getter
 @Entity
+@Data
 public class Country {
 
     @Id
@@ -36,15 +39,4 @@ public class Country {
         this.continent = continent;
     }
 
-    public Long getId() {
-        return id;
-    }
-
-    public String getName() {
-        return name;
-    }
-
-    public String getContinent() {
-        return continent;
-    }
 }
